@@ -1,0 +1,28 @@
+{
+    "experiment_name": "gradient_boosting_20250411_234927",
+    "timestamp": "2025-04-11 23:49:38",
+    "metrics": {
+        "model_type": "gradient_boosting",
+        "max_features": 5000,
+        "test_size": 0.2,
+        "viral_percentile": 90
+    },
+    "params": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+            [
+                1793,
+                0
+            ],
+            [
+                0,
+                207
+            ]
+        ]
+    }
+}
